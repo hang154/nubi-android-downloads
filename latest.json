@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "package": "ai.decisionos.nubi.tablet",
-  "versionCode": 1798408551,
-  "file": "nubi-tablet-1798408551.apk",
-  "sha256": "6c224508a996cc45f8554def981231c6e429bb1bab97740cf8ffbe47aab53e47",
+  "versionCode": 1798507884,
+  "file": "nubi-tablet-1798507884.apk",
+  "sha256": "8da4cc4940145fe89c3eb54a45da6b39fa7c231b4bd580953c7ad64cac803c61",
   "sourceCommit": "0aa50b92fc2d86181c8c359bb89f88c7125fc817",
   "parts": [
-    "nubi-tablet-1798408551.part0",
-    "nubi-tablet-1798408551.part1",
-    "nubi-tablet-1798408551.part2",
-    "nubi-tablet-1798408551.part3"
+    "nubi-tablet-1798507884.part0",
+    "nubi-tablet-1798507884.part1",
+    "nubi-tablet-1798507884.part2",
+    "nubi-tablet-1798507884.part3"
   ]
 }
